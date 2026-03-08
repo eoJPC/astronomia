@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Astronomy Explorer - Explore o universo com animações incríveis">
+    <meta name="theme-color" content="#0a1428">
+    <title>🌌 Astronomy Explorer - Explore o Universo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌌</text></svg>">
+</head>
+<body>
+    <div class="universe">
+        <div class="stars-background"></div>
+        <div class="container">
+            <!-- ==================== HEADER ==================== -->
+            <header class="header">
+                <h1 class="title">Astronomia</h1>
+                <p class="subtitle">Eventos e curiosidades</p>
+            </header>
+
+            <!-- ==================== NAVIGATION BAR ==================== -->
+            <nav class="navbar">
+                <button class="nav-btn active" data-section="dashboard">Dashboard</button>
+                <button class="nav-btn" data-section="planets">Planetas</button>
+                <button class="nav-btn" data-section="constellations">Constelações</button>
+                <button class="nav-btn" data-section="events">Eventos</button>
+            </nav>
+
+            <!-- ==================== MAIN CONTENT ==================== -->
+            <main class="main-content">
+
+                <!-- ========== DASHBOARD SECTION ========== -->
+                <section id="dashboard" class="section active">
+                    <div class="dashboard-grid">
+                        
+                        <!-- Solar System Card -->
+                        <div class="card solar-system-card">
+                            <h2>Sistema Solar</h2>
+                            <div class="solar-system">
+                                <div class="sun"></div>
+                                <div class="orbit orbit-1">
+                                    <div class="planet mercury" title="Mercúrio"></div>
+                                </div>
+                                <div class="orbit orbit-2">
+                                    <div class="planet venus" title="Vênus"></div>
+                                </div>
+                                <div class="orbit orbit-3">
+                                    <div class="planet earth" title="Terra"></div>
+                                </div>
+                                <div class="orbit orbit-4">
+                                    <div class="planet mars" title="Marte"></div>
+                                </div>
+                                <div class="orbit orbit-5">
+                                    <div class="planet jupiter" title="Júpiter"></div>
+                                </div>
+                                <div class="orbit orbit-6">
+                                    <div class="planet saturn" title="Saturno">
+                                        <div class="ring"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Statistics Card -->
+                        <div class="card stats-card">
+                            <h3>Dados Astronômicos Atuais</h3>
+                            <div class="stat-item">
+                                <span class="stat-label">Temperatura do Sol:</span>
+                                <span class="stat-value">5.500°C-6000°C</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Distância Terra-Sol:</span>
+                                <span class="stat-value">149,6M km</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Distância Terra-Lua:</span>
+                                <span class="stat-value">384.400 km</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Idade do Universo:</span>
+                                <span class="stat-value">13,8 Bilhões Anos</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Velocidade da Luz:</span>
+                                <span class="stat-value">299.792 km/s</span>
+                            </div>
+                        </div>
+
+                        <!-- Timeline Card -->
+                        <div class="card timeline-card">
+                            <h3>📅 Cronologia Astronômica</h3>
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <div class="timeline-marker"></div>
+                                    <div class="timeline-content">
+                                        <h4>Big Bang 💥</h4>
+                                        <p>13,8 bilhões de anos atrás</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-marker"></div>
+                                    <div class="timeline-content">
+                                        <h4>Formação do Sol ☀️</h4>
+                                        <p>4,6 bilhões de anos atrás</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-marker"></div>
+                                    <div class="timeline-content">
+                                        <h4>Formação da Terra 🌍</h4>
+                                        <p>4,5 bilhões de anos atrás</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-marker"></div>
+                                    <div class="timeline-content">
+                                        <h4>Surgimento da Vida 🧬</h4>
+                                        <p>3,8 bilhões de anos atrás</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-marker"></div>
+                                    <div class="timeline-content">
+                                        <h4>Dinossauros 🦕</h4>
+                                        <p>252 milhões de anos atrás</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-marker"></div>
+                                    <div class="timeline-content">
+                                        <h4>Humanidade 👨‍🚀</h4>
+                                        <p>300.000 anos atrás</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Interesting Facts Card -->
+                        <div class="card facts-card">
+                            <h3>🎓 Curiosidades Astronômicas</h3>
+                            <div class="facts-list">
+                                <div class="fact-item">
+                                    <span class="fact-icon">⭐</span>
+                                    <div>
+                                        <strong>Via Láctea</strong>
+                                        <p>Nossa galáxia contém cerca de 100-200 bilhões de estrelas</p>
+                                    </div>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-icon">🌑</span>
+                                    <div>
+                                        <strong>Lua Afastando-se</strong>
+                                        <p>A Lua se afasta da Terra a 3,8 cm por ano</p>
+                                    </div>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-icon">💫</span>
+                                    <div>
+                                        <strong>Buraco Negro</strong>
+                                        <p>Sagitário A* é o buraco negro central da Via Láctea</p>
+                                    </div>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-icon">🌠</span>
+                                    <div>
+                                        <strong>Supernova</strong>
+                                        <p>Uma supernova pode ser mais brilhante que uma galáxia inteira</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ========== PLANETS SECTION ========== -->
+                <section id="planets" class="section">
+                    <div class="planets-grid">
+                        
+                        <!-- Mercúrio -->
+                        <div class="planet-card" data-planet="mercury">
+                            <div class="planet-visual mercury-visual"></div>
+                            <h3>☿️ Mercúrio</h3>
+                            <p class="planet-info">O menor planeta e mais próximo do Sol</p>
+                            <div class="planet-details hidden">
+                                <p><strong>Distância do Sol:</strong> 57,9M km</p>
+                                <p><strong>Diâmetro:</strong> 4.879 km</p>
+                                <p><strong>Duração do Dia:</strong> 59 dias terrestres</p>
+                                <p><strong>Temperatura:</strong> -173°C a 427°C</p>
+                                <p><strong>Luas:</strong> Nenhuma</p>
+                            </div>
+                        </div>
+
+                        <!-- Vênus -->
+                        <div class="planet-card" data-planet="venus">
+                            <div class="planet-visual venus-visual"></div>
+                            <h3>♀️ Vênus</h3>
+                            <p class="planet-info">O planeta mais quente do nosso sistema solar</p>
+                            <div class="planet-details hidden">
+                                <p><strong>Distância do Sol:</strong> 108,2M km</p>
+                                <p><strong>Diâmetro:</strong> 12.104 km</p>
+                                <p><strong>Temperatura Superficial:</strong> 464°C</p>
+                                <p><strong>Pressão Atmosférica:</strong> 92 bar</p>
+                                <p><strong>Luas:</strong> Nenhuma</p>
+                            </div>
+                        </div>
+
+                        <!-- Terra -->
+                        <div class="planet-card" data-planet="earth">
+                            <div class="planet-visual earth-visual"></div>
+                            <h3>🌍 Terra</h3>
+                            <p class="planet-info">Nosso lar, o único planeta conhecido com vida</p>
+                            <div class="planet-details hidden">
+                                <p><strong>Distância do Sol:</strong> 149,6M km</p>
+                                <p><strong>Diâmetro:</strong> 12.742 km</p>
+                                <p><strong>Temperatura Média:</strong> 15°C</p>
+                                <p><strong>Duração do Dia:</strong> 24 horas</p>
+                                <p><strong>Luas:</strong> 1 (A Lua)</p>
+                            </div>
+                        </div>
+
+                        <!-- Marte -->
+                        <div class="planet-card" data-planet="mars">
+                            <div class="planet-visual mars-visual"></div>
+                            <h3>♂️ Marte</h3>
+                            <p class="planet-info">O planeta vermelho, foco da exploração futura</p>
+                            <div class="planet-details hidden">
+                                <p><strong>Distância do Sol:</strong> 227,9M km</p>
+                                <p><strong>Diâmetro:</strong> 6.779 km</p>
+                                <p><strong>Temperatura Média:</strong> -65°C</p>
+                                <p><strong>Duração do Dia:</strong> 24,6 horas</p>
+                                <p><strong>Luas:</strong> 2 (Fobos e Deimos)</p>
+                            </div>
+                        </div>
+
+                        <!-- Júpiter -->
+                        <div class="planet-card" data-planet="jupiter">
+                            <div class="planet-visual jupiter-visual"></div>
+                            <h3>♃ Júpiter</h3>
+                            <p class="planet-info">O maior planeta, um gigante gasoso</p>
+                            <div class="planet-details hidden">
+                                <p><strong>Distância do Sol:</strong> 778,5M km</p>
+                                <p><strong>Diâmetro:</strong> 139.820 km</p>
+                                <p><strong>Temperatura (Nuvens):</strong> -110°C</p>
+                                <p><strong>Duração do Dia:</strong> 10 horas</p>
+                                <p><strong>Luas:</strong> 95</p>
+                            </div>
+                        </div>
+
+                        <!-- Saturno -->
+                        <div class="planet-card" data-planet="saturn">
+                            <div class="planet-visual saturn-visual"></div>
+                            <h3>♄ Saturno</h3>
+                            <p class="planet-info">Conhecido por seu magnífico sistema de anéis</p>
+                            <div class="planet-details hidden">
+                                <p><strong>Distância do Sol:</strong> 1.434M km</p>
+                                <p><strong>Diâmetro:</strong> 116.460 km</p>
+                                <p><strong>Temperatura (Nuvens):</strong> -140°C</p>
+                                <p><strong>Duração do Dia:</strong> 10,7 horas</p>
+                                <p><strong>Luas:</strong> 146</p>
+                            </div>
+                        </div>
+
+                        <!-- Urano -->
+                        <div class="planet-card" data-planet="uranus">
+                            <div class="planet-visual uranus-visual"></div>
+                            <h3>♅ Urano</h3>
+                            <p class="planet-info">O planeta que orbita de lado</p>
+                            <div class="planet-details hidden">
+                                <p><strong>Distância do Sol:</strong> 2.873M km</p>
+                                <p><strong>Diâmetro:</strong> 50.724 km</p>
+                                <p><strong>Temperatura (Nuvens):</strong> -195°C</p>
+                                <p><strong>Duração do Dia:</strong> 17 horas</p>
+                                <p><strong>Luas:</strong> 27</p>
+                            </div>
+                        </div>
+
+                        <!-- Netuno -->
+                        <div class="planet-card" data-planet="neptune">
+                            <div class="planet-visual neptune-visual"></div>
+                            <h3>♆ Netuno</h3>
+                            <p class="planet-info">O planeta mais distante do Sol</p>
+                            <div class="planet-details hidden">
+                                <p><strong>Distância do Sol:</strong> 4.495M km</p>
+                                <p><strong>Diâmetro:</strong> 49.244 km</p>
+                                <p><strong>Temperatura (Nuvens):</strong> -200°C</p>
+                                <p><strong>Duração do Dia:</strong> 16 horas</p>
+                                <p><strong>Luas:</strong> 16</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- ========== CONSTELLATIONS SECTION ========== -->
+                <section id="constellations" class="section">
+                    <div class="constellations-grid">
+                        
+                        <div class="constellation-card">
+                            <div class="constellation-visual orion"></div>
+                            <h3>👤 Órion</h3>
+                            <p>O Caçador - Uma das constelações mais reconhecíveis</p>
+                            <div class="constellation-info hidden">
+                                <p><strong>Visibilidade:</strong> Meses de inverno</p>
+                                <p><strong>Brilho:</strong> Alto</p>
+                                <p><strong>Estrelas Principais:</strong> Betelgeuse, Rigel</p>
+                            </div>
+                            <button class="learn-btn">Saiba Mais</button>
+                        </div>
+
+                        <div class="constellation-card">
+                            <div class="constellation-visual ursa-major"></div>
+                            <h3>🐻 Ursa Maior</h3>
+                            <p>A Grande Ursa - Contém a famosa Panela (Big Dipper)</p>
+                            <div class="constellation-info hidden">
+                                <p><strong>Visibilidade:</strong> Circumpolar (visível todo ano)</p>
+                                <p><strong>Brilho:</strong> Médio</p>
+                                <p><strong>Uso:</strong> Navegação pelos apontadores polares</p>
+                            </div>
+                            <button class="learn-btn">Saiba Mais</button>
+                        </div>
+
+                        <div class="constellation-card">
+                            <div class="constellation-visual cassiopeia"></div>
+                            <h3>👑 Cassiopéia</h3>
+                            <p>A Rainha - Nomeada após uma rainha mitológica</p>
+                            <div class="constellation-info hidden">
+                                <p><strong>Visibilidade:</strong> Circumpolar</p>
+                                <p><strong>Brilho:</strong> Médio-Alto</p>
+                                <p><strong>Forma:</strong> Padrão em W ou M</p>
+                            </div>
+                            <button class="learn-btn">Saiba Mais</button>
+                        </div>
+
+                        <div class="constellation-card">
+                            <div class="constellation-visual pegasus"></div>
+                            <h3>🐴 Pégaso</h3>
+                            <p>O Cavalo Alado - Uma constelação destacada do outono</p>
+                            <div class="constellation-info hidden">
+                                <p><strong>Visibilidade:</strong> Outono/Inverno</p>
+                                <p><strong>Brilho:</strong> Médio</p>
+                                <p><strong>Destaque:</strong> Quadrado de Pégaso</p>
+                            </div>
+                            <button class="learn-btn">Saiba Mais</button>
+                        </div>
+
+                        <div class="constellation-card">
+                            <div class="constellation-visual aquarius"></div>
+                            <h3>💧 Aquário</h3>
+                            <p>O Portador de Água - Uma constelação do zodíaco</p>
+                            <div class="constellation-info hidden">
+                                <p><strong>Visibilidade:</strong> Verão-Outono</p>
+                                <p><strong>Brilho:</strong> Fraco</p>
+                                <p><strong>Zodíaco:</strong> De 20 janeiro a 18 de fevereiro</p>
+                            </div>
+                            <button class="learn-btn">Saiba Mais</button>
+                        </div>
+
+                        <div class="constellation-card">
+                            <div class="constellation-visual lyra"></div>
+                            <h3>🎸 Lira</h3>
+                            <p>A Lira - Contém Vega, uma das estrelas mais brilhantes</p>
+                            <div class="constellation-info hidden">
+                                <p><strong>Visibilidade:</strong> Verão-Outono</p>
+                                <p><strong>Brilho:</strong> Alto</p>
+                                <p><strong>Estrela Principal:</strong> Vega (5ª mais brilhante)</p>
+                            </div>
+                            <button class="learn-btn">Saiba Mais</button>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- ========== EVENTS SECTION ========== -->
+                <section id="events" class="section">
+                    <div class="events-list">
+                        
+                        <div class="event-card upcoming">
+                            <div class="event-date">📅 Março 20, 2026</div>
+                            <h3>🌘 Eclipse Lunar Parcial</h3>
+                            <p>Um eclipse lunar parcial será visível da maior parte do mundo. Prepare-se para um espetáculo cósmico!</p>
+                            <div class="event-tags">
+                                <span class="tag">✓ Visível</span>
+                                <span class="tag">🌙 Noite</span>
+                            </div>
+                        </div>
+
+                        <div class="event-card upcoming">
+                            <div class="event-date">📅 Abril 22, 2026</div>
+                            <h3>☄️ Chuva de Meteoros Líridas</h3>
+                            <p>Chuva de meteoros anual com taxas de pico de até 18 meteoros por hora. Ideal para observação!</p>
+                            <div class="event-tags">
+                                <span class="tag">☄️ Meteoros</span>
+                                <span class="tag">⭐ Pico</span>
+                            </div>
+                        </div>
+
+                        <div class="event-card upcoming">
+                            <div class="event-date">📅 Maio 26, 2026</div>
+                            <h3>🌕 Eclipse Lunar Total</h3>
+                            <p>Um dramático eclipse lunar total visível da Europa, África e Ásia. Um evento raro e espetacular!</p>
+                            <div class="event-tags">
+                                <span class="tag">🔴 Total</span>
+                                <span class="tag">💎 Raro</span>
+                            </div>
+                        </div>
+
+                        <div class="event-card upcoming">
+                            <div class="event-date">📅 Junho 21, 2026</div>
+                            <h3>☀️ Solstício de Verão</h3>
+                            <p>O dia mais longo do ano no Hemisfério Norte. Marca o início oficial do verão.</p>
+                            <div class="event-tags">
+                                <span class="tag">🌞 Solstício</span>
+                                <span class="tag">📍 Sazonal</span>
+                            </div>
+                        </div>
+
+                        <div class="event-card upcoming">
+                            <div class="event-date">📅 Julho 15, 2026</div>
+                            <h3>🌠 Chuva de Meteoros Capelídas</h3>
+                            <p>Chuva de meteoros produzida pela órbita do cometa Swift-Tuttle. Até 20 meteoros/hora!</p>
+                            <div class="event-tags">
+                                <span class="tag">☄️ Meteoros</span>
+                                <span class="tag">✨ Espetáculo</span>
+                            </div>
+                        </div>
+
+                        <div class="event-card upcoming">
+                            <div class="event-date">📅 Agosto 12, 2026</div>
+                            <h3>🌟 Chuva de Meteoros Perseidas</h3>
+                            <p>Uma das melhores chuvas de meteoros do ano, com até 60 meteoros por hora no pico!</p>
+                            <div class="event-tags">
+                                <span class="tag">☄️ Melhor</span>
+                                <span class="tag">🎆 Brilhante</span>
+                            </div>
+                        </div>
+
+                        <div class="event-card upcoming">
+                            <div class="event-date">📅 Outubro 9, 2026</div>
+                            <h3>🌙 Eclipse Solar Anular</h3>
+                            <p>Um eclipse solar anular será visível de certos pontos da Terra. O anel de fogo celestial!</p>
+                            <div class="event-tags">
+                                <span class="tag">☀️ Solar</span>
+                                <span class="tag">👁️ Anel de Fogo</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+            </main>
+
+            <!-- ==================== FOOTER ==================== -->
+            <footer class="footer">
+                <div class="footer-content">
+                    <p>✨ Explore o cosmos infinito com Astronomy Explorer ✨</p>
+                    <div class="footer-stats">
+                        <span>🌟 8 Planetas</span>
+                        <span>⭐ 88 Constelações</span>
+                        <span>🔭 Infinitas Possibilidades</span>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+    <!-- External Scripts -->
+    <script src="script.js"></script>
+    
+    <!-- Inline Analytics (Optional) -->
+    <script>
+        console.log('🌌 Astronomy Explorer carregado com sucesso!');
+        console.log('Bem-vindo ao universo interativo!');
+    </script>
+
+</body>
+</html>
